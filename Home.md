@@ -1,1 +1,3 @@
-Welcome to the fluffy wiki!
+# Welcome to the fluffy wiki!
+
+* Code style guide
