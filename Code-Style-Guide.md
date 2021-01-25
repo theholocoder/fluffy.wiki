@@ -3,7 +3,7 @@ For semantic conventions you can use clang-format :
 
 ## General
 
-The code must be c++14 compliant
+The code must be c++20 compliant
 
 
 @todo
