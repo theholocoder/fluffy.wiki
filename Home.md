@@ -16,6 +16,9 @@
 
 ## Graphics and rendering
 
+* [Camera](Camera)
+* [Render with Painter](Painter)
+
 ## Entity Component System
 
 * [ECS](ECS)
@@ -30,6 +33,12 @@
 ## Resources
 
 ## Scene
+
+## Other
+
+* [Types](Variables-Types)
+
+
 
 ## Contribute
 
