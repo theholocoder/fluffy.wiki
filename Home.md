@@ -21,12 +21,7 @@
 
 ## Entity Component System
 
-* [ECS](ECS)
-* [Entity manager (registry)](Entity-Manager)
-* [Entities](Entities)
-* [Components](Components)
-* [Views](Views)
-* [Systems](Systems)
+* Fluffy uses [EnTT](https://github.com/skypjack/entt/wiki/)
 
 ## Input
 
